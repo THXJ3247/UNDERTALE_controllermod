@@ -1,0 +1,13 @@
+# 发布产物（作为 GitHub Release 附件上传，不打进 git 仓库）
+release/*.zip
+release/UTGP_v*/
+
+# 构建中间产物 / 依赖（因版权原因不随仓库分发）
+build/
+dist/
+work/
+tools/
+__pycache__/
+*.pyc
+*.pyo
+*.win
